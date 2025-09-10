@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>OpenHeart — Emotion Journal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ef4444' d='M12 21s-6.7-4.2-9.4-7C.4 11.7.7 8.2 3.1 6.6 5.1 5.2 7.9 5.7 9.4 7.4L12 10l2.6-2.6c1.5-1.7 4.3-2.2 6.3-.8 2.4 1.6 2.7 5.1.5 7.4-2.7 2.8-9.4 7-9.4 7z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Dismissible disclaimer banner -->
+  <div id="disclaimer-banner" class="disclaimer-banner hidden">
+    <p>
+      <strong>Disclaimer:</strong> OpenHeart is for educational purposes only and is
+      <u>not a substitute for therapy or professional mental health care</u>.
+      If you are struggling, please seek help from a qualified professional.
+    </p>
+    <button id="dismiss-disclaimer" aria-label="Dismiss disclaimer">× Got it</button>
+  </div>
+
+  <!-- Nav -->
+  <nav class="topnav" role="navigation" aria-label="Primary">
+    <a class="brand" href="#/">
+      <span class="brand-icon" aria-hidden="true">❤</span>
+      <span class="brand-text">OpenHeart</span>
+    </a>
+    <div class="nav-spacer"></div>
+    <a class="nav-link" href="#/">Home</a>
+    <a class="nav-link" href="#/journal">Journal</a>
+    <a class="nav-link" href="#/analytics">Analytics</a>
+  </nav>
+
+  <!-- App -->
+  <main id="app">
+    <section id="view-home" class="view active">
+      <div class="hero">
+        <h1>OpenHeart</h1>
+        <p class="tagline">A simple, private place to note your feelings and see gentle insights.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#/journal">Start journaling</a>
+          <a class="btn" href="#/analytics">View analytics</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-journal" class="view">
+      <h2>New Entry</h2>
+      <div id="entry-form"></div>
+      <h2>Entries</h2>
+      <div id="entry-list"></div>
+    </section>
+
+    <section id="view-analytics" class="view">
+      <h2>Analytics</h2>
+      <div id="analytics"></div>
+    </section>
+  </main>
+
+  <!-- Clarify dialog -->
+  <div id="clarify-dialog" class="dialog hidden"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "52373439-9d8a-41b9-a3c6-17bdd18cb5bc",
+    "text": "happ",
+    "label": "Happy",
+    "confidence": 100,
+    "createdAt": "2025-09-09T12:19:07.614Z",
+    "updatedAt": "2025-09-09T12:19:08.949Z"
+  },
+  {
+    "id": "3754d676-e92b-4907-bd70-276641a8526f",
+    "text": "blue",
+    "label": "Sad",
+    "confidence": 78,
+    "createdAt": "2025-09-09T12:18:59.839Z",
+    "updatedAt": "2025-09-09T12:18:59.839Z"
+  }
+]
